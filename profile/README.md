@@ -1,5 +1,7 @@
-## TestLens accelerates Java and Kotlin pull request workflows!
+## TestLens: the missing test data platform for GitHub Actions
 
-Know this problem? You’re done with implementing a feature, but getting your PR through the CI pipeline is tedious. TestLens assists you to get your pull requests merged faster by posting an easy-to-read summary of failed tests and by rerunning failed tests only!
+TestLens records every test execution in your GitHub Actions workflows, on every branch and pull request, and uses that history to detect flaky tests. Get that data in a [Test Dashboard issue](https://testlens.app/docs/features/dashboard/), via the [TestLens CLI](https://testlens.app/docs/features/cli/), and in a live [pull request comment](https://testlens.app/docs/features/pr-comment/) to mute and rerun failed tests.
 
-**👉 [Install TestLens now](https://github.com/marketplace/testlens-app)!**
+Works with Gradle and Maven builds that run tests on the JUnit Platform (JUnit, Spock, Kotest, ...).
+
+**👉 [Install TestLens now](https://github.com/marketplace/testlens-app)!** · [Website](https://testlens.app) · [Docs](https://testlens.app/docs/) · [Blog](https://testlens.app/blog/)
